@@ -1,0 +1,7 @@
+﻿  dod.cpp
+C:\Users\Daria\Desktop\Університет\Алгоритмізація та програмування\Лаболаторна 9\Лаболаторна 9.1\laba 9.1\laba 9.1\dod.cpp(19,1): error C1010: unexpected end of file while looking for precompiled header. Did you forget to add '#include "pch.h"' to your source?
+  sum.cpp
+C:\Users\Daria\Desktop\Університет\Алгоритмізація та програмування\Лаболаторна 9\Лаболаторна 9.1\laba 9.1\laba 9.1\sum.cpp(31,1): error C1010: unexpected end of file while looking for precompiled header. Did you forget to add '#include "pch.h"' to your source?
+  UnitTest9.1.cpp
+C:\Users\Daria\Desktop\Університет\Алгоритмізація та програмування\Лаболаторна 9\Лаболаторна 9.1\laba 9.1\UnitTest9.1\UnitTest9.1.cpp(28,1): error C1010: unexpected end of file while looking for precompiled header. Did you forget to add '#include "pch.h"' to your source?
+  Generating Code...
